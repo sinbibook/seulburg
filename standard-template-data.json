@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.62.0",
-    "generatedAt": "2026-12-07T05:05:30.838369626Z",
+    "version": "1.63.0",
+    "generatedAt": "2026-12-07T10:33:10.358289854Z",
     "templateType": "fullpage_scroll",
     "propertyId": "d15f9dd3-7fe4-4997-b938-d789e153803a",
     "homepageId": "74674c96-f959-455a-8a1e-83dd1889b767"
@@ -1976,7 +1976,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/74674c96-f959-455a-8a1e-83dd1889b767/roomtype_interior/1787645358152-fa6g3xamvn.jpg",
               "sortOrder": 3,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "a2ba6e7b-e578-4cf2-9595-752bddcba68a",
               "category": "roomtype_interior"
             },
@@ -1985,7 +1985,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/74674c96-f959-455a-8a1e-83dd1889b767/roomtype_interior/1787645358151-lf2yl6zbyy.jpg",
               "sortOrder": 4,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "a2ba6e7b-e578-4cf2-9595-752bddcba68a",
               "category": "roomtype_interior"
             },
@@ -1994,7 +1994,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/74674c96-f959-455a-8a1e-83dd1889b767/roomtype_interior/1787645358076-gplahnfz7a.jpg",
               "sortOrder": 5,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "a2ba6e7b-e578-4cf2-9595-752bddcba68a",
               "category": "roomtype_interior"
             },
@@ -2003,7 +2003,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/74674c96-f959-455a-8a1e-83dd1889b767/roomtype_interior/1787645358098-91xt0o4yw0.jpg",
               "sortOrder": 6,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "a2ba6e7b-e578-4cf2-9595-752bddcba68a",
               "category": "roomtype_interior"
             },
