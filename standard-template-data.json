@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.63.0",
-    "generatedAt": "2026-12-07T10:33:10.358289854Z",
+    "version": "1.64.0",
+    "generatedAt": "2026-12-07T10:34:24.177813419Z",
     "templateType": "fullpage_scroll",
     "propertyId": "d15f9dd3-7fe4-4997-b938-d789e153803a",
     "homepageId": "74674c96-f959-455a-8a1e-83dd1889b767"
@@ -2012,7 +2012,7 @@
               "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/74674c96-f959-455a-8a1e-83dd1889b767/roomtype_interior/1787645358150-w67txrrsc9.jpg",
               "sortOrder": 7,
               "description": "",
-              "isSelected": true,
+              "isSelected": false,
               "blockId": "a2ba6e7b-e578-4cf2-9595-752bddcba68a",
               "category": "roomtype_interior"
             },
