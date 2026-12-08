@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.70.0",
-    "generatedAt": "2026-12-08T00:40:19.284179668Z",
+    "version": "1.71.0",
+    "generatedAt": "2026-12-08T00:42:11.825736675Z",
     "templateType": "fullpage_scroll",
     "propertyId": "d15f9dd3-7fe4-4997-b938-d789e153803a",
     "homepageId": "74674c96-f959-455a-8a1e-83dd1889b767"
@@ -1603,6 +1603,26 @@
         "facility": [
           {
             "id": "42e34278-016a-4139-8053-9d00f8c8bf8a",
+            "sections": [
+              {
+                "hero": {
+                  "title": " ",
+                  "images": [ ]
+                },
+                "about": {
+                  "title": " ",
+                  "images": [ ]
+                },
+                "experience": {
+                  "benefits": [ ],
+                  "features": [ ],
+                  "additionalInfos": [ ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "a3f71b75-108c-4237-9ade-81a471512447",
             "sections": [
               {
                 "hero": {
